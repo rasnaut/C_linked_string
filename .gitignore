@@ -1,0 +1,3 @@
+*.o
+main
+test_linked_string
